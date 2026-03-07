@@ -6,7 +6,7 @@ Find, review, and clean up macOS screenshots in bulk.
 
 ## Why
 
-Screenshots accumulate across Desktop, Downloads, and other folders. macOS has no built-in way to see them all at once and triage in bulk. ScreenSweep uses Spotlight metadata (`kMDItemIsScreenCapture`) to find every screenshot on your system, displays them in a thumbnail grid, and lets you move them to a staging folder or trash them en masse.
+Screenshots accumulate everywhere — Desktop, Downloads, random folders — and macOS has no built-in way to see them all at once. ScreenSweep uses Spotlight metadata to find every screenshot on your system, displays them in a grid, and lets you triage in bulk. It's the cleanup tool I needed after years of Cmd+Shift+4.
 
 ## Install
 
